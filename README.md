@@ -18,11 +18,11 @@
 [![Vitest](https://img.shields.io/badge/Vitest-5.x-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue)](#)
-[![Version](https://img.shields.io/badge/Version-1.1.0-green)](#)
+[![Version](https://img.shields.io/badge/Version-1.2.0-green)](#)
 [![Tests](https://img.shields.io/badge/Tests-93%20passing-brightgreen)](#测试)
 [![License](https://img.shields.io/badge/License-学习与个人使用-orange)](#许可)
 
-**🚧 源码整理中，即将开源**
+**🚧 1.2.0版本正在开发中，新增规则集和元数据等高度自定义化功能**
 
 </div>
 
@@ -138,7 +138,7 @@
 
 启动后即见：顶部为导入操作与主题/更多菜单，模式标签页切换六种规则，中间大表为"修改前 / 修改后"实时预览，底部按作用域分组的操作区（清单操作 │ 撤销 / 重命名）。
 
-| 亮色主题 | 暗色主题 |
+| 查找替换（亮色主题） | 新增内容 · 插入位置（暗色主题） |
 |:---:|:---:|
 | ![查找替换](assets/screenshot-light-find-replace.png) | ![新增内容-暗色](assets/screenshot-dark-insert.png) |
 
@@ -237,9 +237,9 @@ cd src-tauri && cargo test   # Rust 后端单测
 
 | 平台 | 默认矩阵 | 产物（统一命名 NameShift-{版本}-{平台}-{架构}） |
 |---|---|---|
-| Windows | x64（宿主）+ arm64（已装 target 时） | `NameShift-1.1.0-Windows-x64-setup.exe` / `…-Windows-arm64-setup.exe` |
-| macOS | universal 单包（需双 target，未装回退宿主架构） | `NameShift-1.1.0-MacOS-universal.dmg` |
-| Linux | 宿主架构（跨架构请用 CI arm runner） | `NameShift-1.1.0-Linux-x64.deb` / `…-Linux-x64.AppImage` |
+| Windows | x64（宿主）+ arm64（已装 target 时） | `NameShift-1.2.0-Windows-x64-setup.exe` / `…-Windows-arm64-setup.exe` |
+| macOS | universal 单包（需双 target，未装回退宿主架构） | `NameShift-1.2.0-MacOS-universal.dmg` |
+| Linux | 宿主架构（跨架构请用 CI arm runner） | `NameShift-1.2.0-Linux-x64.deb` / `…-Linux-x64.AppImage` |
 
 - 打包目标按平台配置文件声明：`tauri.windows.conf.json`（NSIS）、
   `tauri.linux.conf.json`（deb + AppImage）、`tauri.macos.conf.json`（`["app", "dmg"]`），
@@ -277,4 +277,4 @@ Rust GUI 无法跨操作系统交叉编译（GTK / WebView2 系统依赖），"�
 
 ## 📄 许可
 
-供学习与个人使用，永久免费。
+个人使用软件永久免费，企业使用方案正在开发中。
